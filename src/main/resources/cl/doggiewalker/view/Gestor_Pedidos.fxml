@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="1305.0" style="-fx-background-color: #F9F6F0;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.doggiewalker.controller.ControladorGestorPedido">
+    <children>
+        <TitledPane animated="false" collapsible="false" expanded="false" focusTraversable="false" graphicTextGap="5.0" prefHeight="45.0" prefWidth="1305.0" style="-fx-body-color: #6B8E6A; -fx-text-fill: white;" text="Doggie Walker - Gestión de pedidos                                                                                                                                                                                                                                                  Usuario: admin" textFill="WHITE" wrapText="true">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+            <content>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="0.0" prefWidth="0.0" />
+            </content>
+        </TitledPane>
+
+        <TitledPane animated="false" collapsible="false" layoutX="40.0" layoutY="58.0" prefHeight="567.0" prefWidth="322.0" style="-fx-body-color: #EFE6DC; -fx-text-fill: #4A3E3D; -fx-box-border: #D7C4B7;" text="Datos del pedido">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+            <content>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="558.0" prefWidth="321.0" style="-fx-background-color: #EFE6DC;">
+                    <children>
+                        <Button fx:id="btnNavegacion" layoutX="207.0" layoutY="2.0" mnemonicParsing="false" onAction="#mostrarMenuNavegacion" prefHeight="22.0" prefWidth="110.0" style="-fx-background-color: #6B8E6A; -fx-text-fill: white; -fx-font-size: 11px; -fx-font-weight: bold;" text="⚙ Cambiar Vista" />
+
+                        <Label layoutX="16.0" layoutY="15.0" text="Código" textFill="#5A4F4E" />
+                        <TextField fx:id="txtCodigo" layoutX="15.0" layoutY="34.0" prefHeight="26.0" prefWidth="99.0" />
+
+                        <Label layoutX="122.0" layoutY="15.0" text="Tipo de pedido" textFill="#5A4F4E" />
+                        <ComboBox fx:id="cmbTipo" layoutX="120.0" layoutY="34.0" onAction="#cambiarTipo" prefHeight="26.0" prefWidth="165.0" />
+
+                        <Label layoutX="17.0" layoutY="65.0" text="Cliente" textFill="#5A4F4E" />
+                        <ComboBox fx:id="cmbCliente" layoutX="15.0" layoutY="84.0" onAction="#seleccionarCliente" prefHeight="26.0" prefWidth="270.0" />
+
+                        <Label layoutX="16.0" layoutY="120.0" text="Dirección" textFill="#5A4F4E" />
+                        <TextField fx:id="txtDireccionCliente" layoutX="15.0" layoutY="139.0" prefHeight="26.0" prefWidth="270.0" />
+
+                        <Label layoutX="16.0" layoutY="175.0" text="Fecha" textFill="#5A4F4E" />
+                        <DatePicker fx:id="dpFecha" layoutX="14.0" layoutY="194.0" prefHeight="26.0" prefWidth="120.0" />
+
+                        <Label layoutX="142.0" layoutY="175.0" text="Escanear Código" textFill="#5A4F4E" />
+                        <TextField fx:id="txtCodigoBarra" layoutX="140.0" layoutY="194.0" onAction="#escanearProducto" prefWidth="145.0" promptText="Pase el escáner..." />
+
+                        <Label layoutX="16.0" layoutY="230.0" text="Producto" textFill="#5A4F4E" />
+                        <ComboBox fx:id="cmbProducto" layoutX="14.0" layoutY="249.0" prefWidth="120.0" />
+
+                        <Label layoutX="140.0" layoutY="230.0" text="Cantidad" textFill="#5A4F4E" />
+                        <TextField fx:id="txtCantidad" layoutX="139.0" layoutY="249.0" prefHeight="26.0" prefWidth="145.0" />
+
+                        <Label layoutX="16.0" layoutY="285.0" text="Agregado / Medicina" textFill="#5A4F4E" />
+                        <ComboBox fx:id="cmbAgregado" layoutX="14.0" layoutY="304.0" prefWidth="120.0" />
+
+                        <Label layoutX="142.0" layoutY="285.0" text="Cant. agregados" textFill="#5A4F4E" />
+                        <TextField fx:id="txtCantidadAgregados" layoutX="140.0" layoutY="304.0" prefHeight="26.0" prefWidth="145.0" />
+
+                        <Label layoutX="16.0" layoutY="340.0" text="Método de pago" textFill="#5A4F4E" />
+                        <ComboBox fx:id="cmbMetodoPago" layoutX="14.0" layoutY="359.0" prefHeight="26.0" prefWidth="270.0" />
+
+                        <Label layoutX="16.0" layoutY="395.0" text="Zona" textFill="#5A4F4E" />
+                        <ComboBox fx:id="cmbZona" layoutX="14.0" layoutY="414.0" prefHeight="26.0" prefWidth="95.0" />
+
+                        <Label layoutX="118.0" layoutY="395.0" text="Distancia (km)" textFill="#5A4F4E" />
+                        <TextField fx:id="txtDistancia" layoutX="116.0" layoutY="414.0" prefHeight="26.0" prefWidth="75.0" />
+
+                        <Label layoutX="201.0" layoutY="395.0" text="Hora" textFill="#5A4F4E" />
+                        <TextField fx:id="txtHora" layoutX="200.0" layoutY="414.0" prefHeight="26.0" prefWidth="85.0" />
+
+                        <Label layoutX="16.0" layoutY="450.0" text="N° de retiro" textFill="#5A4F4E" />
+                        <TextField fx:id="txtNumeroRetiro" layoutX="14.0" layoutY="469.0" prefHeight="26.0" prefWidth="95.0" />
+
+                        <Button layoutX="130.0" layoutY="475.0" mnemonicParsing="false" onAction="#guardarPedido" prefHeight="35.0" prefWidth="80.0" style="-fx-background-color: #E29C68; -fx-text-fill: white; -fx-font-weight: bold;" text="Guardar" />
+                        <Button layoutX="220.0" layoutY="475.0" mnemonicParsing="false" onAction="#limpiarFormulario" prefHeight="35.0" prefWidth="80.0" style="-fx-background-color: #8FA89B; -fx-text-fill: white; -fx-font-weight: bold;" text="Limpiar" />
+                    </children>
+                </AnchorPane>
+            </content>
+        </TitledPane>
+
+        <TableView fx:id="tablaPedidos" layoutX="400.0" layoutY="130.0" onMouseClicked="#seleccionarPedido" prefHeight="430.0" prefWidth="865.0">
+            <columns>
+                <TableColumn fx:id="colCodigo" prefWidth="100.0" text="Código" />
+                <TableColumn fx:id="colTipo" prefWidth="100.0" text="Tipo" />
+                <TableColumn fx:id="colCliente" prefWidth="150.0" text="Cliente" />
+                <TableColumn fx:id="colFecha" prefWidth="120.0" text="Fecha" />
+                <TableColumn fx:id="colProducto" prefWidth="200.0" text="Producto" />
+                <TableColumn fx:id="colEstado" prefWidth="100.0" text="Estado" />
+                <TableColumn fx:id="colTotal" prefWidth="93.0" text="Total" />
+            </columns>
+        </TableView>
+
+        <HBox alignment="CENTER_LEFT" layoutX="400.0" layoutY="80.0" prefHeight="35.0" prefWidth="865.0" style="-fx-background-color: white; -fx-border-color: #D7C4B7; -fx-padding: 0 10 0 10;">
+            <children>
+                <Label text="  " textFill="#9A8B80" />
+                <TextField fx:id="txtBuscar" onKeyReleased="#buscar" prefHeight="26.0" prefWidth="800.0" promptText="Buscar por código, cliente o estado..." style="-fx-background-color: transparent;" />
+            </children>
+        </HBox>
+
+        <Label fx:id="lblMensaje" layoutX="400.0" layoutY="570.0" prefHeight="20.0" prefWidth="865.0" style="-fx-text-fill: #D96B62; -fx-font-weight: bold;" />
+
+        <Button layoutX="400.0" layoutY="600.0" mnemonicParsing="false" onAction="#actualizarPedido" prefHeight="35.0" prefWidth="110.0" style="-fx-background-color: #E5DDD4; -fx-text-fill: #4A3E3D;" text="Actualizar" />
+        <Button layoutX="525.0" layoutY="600.0" mnemonicParsing="false" onAction="#avanzarEstado" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #E5DDD4; -fx-text-fill: #4A3E3D;" text="Avanzar estado" />
+        <Button layoutX="660.0" layoutY="600.0" mnemonicParsing="false" onAction="#registrarPago" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #E5DDD4; -fx-text-fill: #4A3E3D;" text="Registrar pago" />
+        <Button layoutX="795.0" layoutY="600.0" mnemonicParsing="false" onAction="#verDetalle" prefHeight="35.0" prefWidth="110.0" style="-fx-background-color: #E5DDD4; -fx-text-fill: #4A3E3D;" text="Ver detalle" />
+        <Button layoutX="1155.0" layoutY="600.0" mnemonicParsing="false" onAction="#eliminarPedido" prefHeight="35.0" prefWidth="110.0" style="-fx-background-color: #D96B62; -fx-text-fill: white; -fx-font-weight: bold;" text="Eliminar" />
+    </children>
+</AnchorPane>
